@@ -1,7 +1,5 @@
 # Carl Bowen
 
-<img align="right" width="170" src="./assets/carl-bowen.png" alt="Carl Bowen">
-
 ### Principal Engineer · Applied AI & AI Enablement
 
 **Founder/CEO @ iEmpyrean · Former CTO / Founding Engineer · 10+ years in software engineering**
